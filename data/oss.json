@@ -1,0 +1,926 @@
+{
+  "user": "jadibdev",
+  "generatedAt": "2026-12-08T17:34:41.629Z",
+  "source": "GitHub REST API",
+  "minStars": 50,
+  "repos": {
+    "zed-industries/zed": {
+      "stars": 96554,
+      "url": "https://github.com/zed-industries/zed"
+    },
+    "PostHog/posthog": {
+      "stars": 41440,
+      "url": "https://github.com/PostHog/posthog"
+    },
+    "vercel/ai": {
+      "stars": 28445,
+      "url": "https://github.com/vercel/ai"
+    },
+    "supabase/supabase": {
+      "stars": 116006,
+      "url": "https://github.com/supabase/supabase"
+    },
+    "huggingface/smolagents": {
+      "stars": 30724,
+      "url": "https://github.com/huggingface/smolagents"
+    },
+    "BerriAI/litellm": {
+      "stars": 64747,
+      "url": "https://github.com/BerriAI/litellm"
+    },
+    "crewAIInc/crewAI": {
+      "stars": 61632,
+      "url": "https://github.com/crewAIInc/crewAI"
+    },
+    "run-llama/llama_index": {
+      "stars": 53191,
+      "url": "https://github.com/run-llama/llama_index"
+    },
+    "Significant-Gravitas/AutoGPT": {
+      "stars": 188364,
+      "url": "https://github.com/Significant-Gravitas/AutoGPT"
+    },
+    "vercel-labs/json-render": {
+      "stars": 19997,
+      "url": "https://github.com/vercel-labs/json-render"
+    },
+    "pierrecomputer/pierre": {
+      "stars": 6739,
+      "url": "https://github.com/pierrecomputer/pierre"
+    },
+    "openai/codex": {
+      "stars": 137642,
+      "url": "https://github.com/openai/codex"
+    },
+    "Shopify/ruby-lsp": {
+      "stars": 2047,
+      "url": "https://github.com/Shopify/ruby-lsp"
+    },
+    "supabase/cli": {
+      "stars": 2477,
+      "url": "https://github.com/supabase/cli"
+    },
+    "langchain-ai/langchain": {
+      "stars": 150531,
+      "url": "https://github.com/langchain-ai/langchain"
+    }
+  },
+  "items": [
+    {
+      "kind": "pr",
+      "repo": "zed-industries/zed",
+      "number": 67895,
+      "title": "editor: Fix Backspace leaving closing quote in empty strings",
+      "url": "https://github.com/zed-industries/zed/pull/67895",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-12-05T15:19:30Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 1798,
+      "deletions": 177,
+      "changedFiles": 16,
+      "commits": 6,
+      "reviewComments": 43,
+      "comments": 4,
+      "reviewers": [
+        "SomeoneToIgnore"
+      ],
+      "approved": false,
+      "labels": [
+        "area:editor",
+        "cla-signed",
+        "first contribution"
+      ],
+      "firstActivityAt": "2026-12-05T15:19:30Z"
+    },
+    {
+      "kind": "issue",
+      "repo": "PostHog/posthog",
+      "number": 143956,
+      "title": "Realtime cohorts: a relative date filter is frozen at save time",
+      "url": "https://github.com/PostHog/posthog/issues/143956",
+      "status": "open",
+      "createdAt": "2026-11-28T16:44:02Z",
+      "closedAt": null,
+      "comments": 1,
+      "labels": [
+        "bug",
+        "feature/cohorts"
+      ],
+      "firstActivityAt": "2026-11-28T16:44:02Z"
+    },
+    {
+      "firstActivityAt": "2026-11-24T08:47:07Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "PostHog/posthog",
+      "number": 92803,
+      "title": "Static cohort population can be permanently half-written after a transient personhog failure",
+      "url": "https://github.com/PostHog/posthog/issues/92803",
+      "status": "open",
+      "createdAt": "2026-09-01T18:16:35Z",
+      "closedAt": null,
+      "comments": 1,
+      "labels": [
+        "feature/feature-flags",
+        "team/feature-flags"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-11-24T08:47:05Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "PostHog/posthog",
+      "number": 29959,
+      "title": "Feature request(Cohorts): Edit history for cohorts",
+      "url": "https://github.com/PostHog/posthog/issues/29959",
+      "status": "resolved",
+      "createdAt": "2025-03-14T13:53:39Z",
+      "closedAt": "2026-11-29T15:37:26Z",
+      "comments": 2,
+      "labels": [
+        "enhancement",
+        "feature/cohorts",
+        "feature/feature-flags",
+        "team/feature-flags"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "PostHog/posthog",
+      "number": 136532,
+      "title": "feat(personhog): delete chosen members from a cohort in one call",
+      "url": "https://github.com/PostHog/posthog/pull/136532",
+      "status": "landed",
+      "draft": false,
+      "createdAt": "2026-11-16T15:47:50Z",
+      "closedAt": "2026-11-18T23:11:18Z",
+      "landedAt": "2026-11-18T23:11:04Z",
+      "landedVia": {
+        "number": 138399,
+        "url": "https://github.com/PostHog/posthog/pull/138399",
+        "mergedAt": "2026-11-18T23:11:04Z",
+        "by": "haacked",
+        "evidenceUrl": "https://github.com/PostHog/posthog/pull/136532#issuecomment-6993783718"
+      },
+      "additions": 607,
+      "deletions": 50,
+      "changedFiles": 29,
+      "commits": 7,
+      "reviewComments": 8,
+      "comments": 5,
+      "reviewers": [
+        "haacked"
+      ],
+      "approved": true,
+      "labels": [
+        "feature/cohorts",
+        "team/feature-flags"
+      ],
+      "summary": "Added a personhog RPC that removes up to 10,000 listed people from a cohort in one call, deleting them in concurrent chunks.",
+      "note": null,
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-11-16T15:47:50Z"
+    },
+    {
+      "firstActivityAt": "2026-11-16T12:30:31Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "huggingface/smolagents",
+      "number": 2923,
+      "title": "BUG: Stop sequences sent to the provider cut off reasoning models mid-thought, leaving empty content",
+      "url": "https://github.com/huggingface/smolagents/issues/2923",
+      "status": "open",
+      "createdAt": "2026-10-08T18:31:30Z",
+      "closedAt": null,
+      "comments": 2,
+      "labels": []
+    },
+    {
+      "firstActivityAt": "2026-11-13T17:39:00Z",
+      "myComments": 1,
+      "kind": "review",
+      "repo": "vercel/ai",
+      "number": 24984,
+      "title": "fix(ai): propagate telemetry subscriber stream replacements to execution result (#24970)",
+      "url": "https://github.com/vercel/ai/pull/24984",
+      "status": "closed",
+      "createdAt": "2026-11-12T18:50:12Z",
+      "closedAt": "2026-11-16T20:28:38Z",
+      "comments": 4,
+      "labels": [
+        "task-identify-harness-labels-done"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-11-13T14:59:10Z",
+      "myComments": 1,
+      "kind": "review",
+      "repo": "vercel/ai",
+      "number": 24748,
+      "title": "fix(ai): avoid unhandled rejection when stopStream is called on the last finish-step",
+      "url": "https://github.com/vercel/ai/pull/24748",
+      "status": "closed",
+      "createdAt": "2026-11-09T03:30:33Z",
+      "closedAt": "2026-12-04T03:55:44Z",
+      "comments": 4,
+      "labels": [
+        "task-identify-harness-labels-done"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "PostHog/posthog",
+      "number": 135119,
+      "title": "feat(cohorts): add an explicit replace for query-populated static cohorts",
+      "url": "https://github.com/PostHog/posthog/pull/135119",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-11-13T01:19:39Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 7344,
+      "deletions": 618,
+      "changedFiles": 51,
+      "commits": 137,
+      "reviewComments": 278,
+      "comments": 10,
+      "reviewers": [
+        "haacked"
+      ],
+      "approved": false,
+      "labels": [
+        "feature/cohorts",
+        "team/feature-flags"
+      ],
+      "firstActivityAt": "2026-11-13T01:19:39Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "vercel/ai",
+      "number": 24911,
+      "title": "fix(ai): enforce abort signal in pre-step approved tool execution (#24624)",
+      "url": "https://github.com/vercel/ai/pull/24911",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-11-10T23:29:32Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 600,
+      "deletions": 0,
+      "changedFiles": 6,
+      "commits": 6,
+      "reviewComments": 3,
+      "comments": 7,
+      "reviewers": [
+        "agammann"
+      ],
+      "approved": false,
+      "labels": [
+        "task-identify-harness-labels-done"
+      ],
+      "firstActivityAt": "2026-11-10T23:29:32Z"
+    },
+    {
+      "firstActivityAt": "2026-11-10T18:26:27Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "vercel/ai",
+      "number": 24524,
+      "title": "`streamText`: `streamRetries` re-dials the provider immediately, with no delay, backoff or `retry-after` handling",
+      "url": "https://github.com/vercel/ai/issues/24524",
+      "status": "resolved",
+      "createdAt": "2026-11-04T20:30:13Z",
+      "closedAt": "2026-12-01T15:47:02Z",
+      "comments": 6,
+      "labels": [
+        "task-identify-issue-type-done",
+        "task-bug-reproduction-success",
+        "merged-main",
+        "factory-active",
+        "task-identify-harness-labels-done",
+        "discovery:usage"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-11-09T19:31:38Z",
+      "myComments": 5,
+      "kind": "triage",
+      "repo": "vercel/ai",
+      "number": 24624,
+      "title": "Tool-approval continuation: approved calls run before the first step, so onStepEnd checkpoints miss their results (crash, then resume re-executes the approved call)",
+      "url": "https://github.com/vercel/ai/issues/24624",
+      "status": "open",
+      "createdAt": "2026-11-05T21:43:11Z",
+      "closedAt": null,
+      "comments": 15,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "task-identify-harness-labels-done",
+        "discovery:other"
+      ]
+    },
+    {
+      "kind": "issue",
+      "repo": "vercel-labs/json-render",
+      "number": 466,
+      "title": "chat: buttons repeated in one Actions share an id, and Slack rejects the card with invalid_blocks",
+      "url": "https://github.com/vercel-labs/json-render/issues/466",
+      "status": "resolved",
+      "createdAt": "2026-11-08T23:10:36Z",
+      "closedAt": "2026-12-04T00:32:49Z",
+      "comments": 0,
+      "labels": [],
+      "firstActivityAt": "2026-11-08T23:10:36Z"
+    },
+    {
+      "firstActivityAt": "2026-11-05T18:54:16Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "pierrecomputer/pierre",
+      "number": 1251,
+      "title": "Bug: useCSSClasses has no effect: token colors are always inline style attributes",
+      "url": "https://github.com/pierrecomputer/pierre/issues/1251",
+      "status": "open",
+      "createdAt": "2026-11-02T23:21:30Z",
+      "closedAt": null,
+      "comments": 1,
+      "labels": []
+    },
+    {
+      "firstActivityAt": "2026-11-05T14:27:52Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "PostHog/posthog",
+      "number": 124590,
+      "title": "Google Ads source undercounts spend: segments.click_type drops cost on app/video click types",
+      "url": "https://github.com/PostHog/posthog/issues/124590",
+      "status": "open",
+      "createdAt": "2026-10-28T05:11:21Z",
+      "closedAt": null,
+      "comments": 2,
+      "labels": []
+    },
+    {
+      "firstActivityAt": "2026-11-04T23:11:30Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "vercel/ai",
+      "number": 24329,
+      "title": "harness-pi: deferred MCP tools loaded with tool_search are declared removed after a session resumes from sessionStorage",
+      "url": "https://github.com/vercel/ai/issues/24329",
+      "status": "open",
+      "createdAt": "2026-11-01T11:51:19Z",
+      "closedAt": null,
+      "comments": 5,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "harness/pi",
+        "task-identify-harness-labels-done",
+        "discovery:other"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-11-03T22:54:57Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "Shopify/ruby-lsp",
+      "number": 4253,
+      "title": "Indexing exclusions are ignored with the Rubydex indexer (0.27.0.beta5)",
+      "url": "https://github.com/Shopify/ruby-lsp/issues/4253",
+      "status": "open",
+      "createdAt": "2026-10-30T03:34:20Z",
+      "closedAt": null,
+      "comments": 1,
+      "labels": []
+    },
+    {
+      "firstActivityAt": "2026-11-03T15:20:39Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "openai/codex",
+      "number": 58433,
+      "title": "Windows sandbox: an approved request_permissions write to a file that does not exist yet is dropped (exists() filter), so the write fails and is asked again",
+      "url": "https://github.com/openai/codex/issues/58433",
+      "status": "open",
+      "createdAt": "2026-10-30T21:00:56Z",
+      "closedAt": null,
+      "comments": 6,
+      "labels": [
+        "bug",
+        "windows-os",
+        "sandbox",
+        "CLI"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-11-02T16:25:59Z",
+      "myComments": 5,
+      "kind": "triage",
+      "repo": "PostHog/posthog",
+      "number": 121486,
+      "title": "Static cohort population from a query: times out on queries the API runs fine, fails on extra columns, and recalculation appends instead of replacing",
+      "url": "https://github.com/PostHog/posthog/issues/121486",
+      "status": "open",
+      "createdAt": "2026-10-21T18:41:41Z",
+      "closedAt": null,
+      "comments": 9,
+      "labels": [
+        "P2",
+        "team/feature-flags"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-11-01T14:51:56Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "vercel/ai",
+      "number": 23608,
+      "title": "WorkflowAgent emits no tool-call telemetry inside a workflow (model calls fixed in #22378, tools still missing)",
+      "url": "https://github.com/vercel/ai/issues/23608",
+      "status": "resolved",
+      "createdAt": "2026-10-20T13:21:18Z",
+      "closedAt": "2026-11-11T12:27:28Z",
+      "comments": 5,
+      "labels": [
+        "task-identify-issue-type-done",
+        "factory-active",
+        "task-identify-harness-labels-done",
+        "discovery:audit"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "vercel/ai",
+      "number": 24334,
+      "title": "fix(workflow): emit tool-call telemetry inside workflows",
+      "url": "https://github.com/vercel/ai/pull/24334",
+      "status": "closed",
+      "draft": false,
+      "createdAt": "2026-11-01T14:51:37Z",
+      "closedAt": "2026-11-02T22:01:52Z",
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 1084,
+      "deletions": 120,
+      "changedFiles": 10,
+      "commits": 3,
+      "reviewComments": 6,
+      "comments": 0,
+      "reviewers": [
+        "aayush-kapoor"
+      ],
+      "approved": false,
+      "labels": [
+        "task-identify-harness-labels-done"
+      ],
+      "summary": null,
+      "note": "Replaced by the maintainers' own fix in #24408, which also resolved the issue.",
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-11-01T14:51:37Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "supabase/supabase",
+      "number": 52573,
+      "title": "fix(pg-meta): quote scalar function config values on update",
+      "url": "https://github.com/supabase/supabase/pull/52573",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-10-30T20:27:40Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 119,
+      "deletions": 1,
+      "changedFiles": 2,
+      "commits": 2,
+      "reviewComments": 3,
+      "comments": 5,
+      "reviewers": [],
+      "approved": false,
+      "labels": [],
+      "firstActivityAt": "2026-10-30T20:27:40Z"
+    },
+    {
+      "kind": "issue",
+      "repo": "supabase/supabase",
+      "number": 52571,
+      "title": "pg-meta: editing a function corrupts scalar config_params (SET ... TO) values",
+      "url": "https://github.com/supabase/supabase/issues/52571",
+      "status": "open",
+      "createdAt": "2026-10-30T20:20:09Z",
+      "closedAt": null,
+      "comments": 0,
+      "labels": [
+        "pr-opened",
+        "external-issue"
+      ],
+      "firstActivityAt": "2026-10-30T20:20:09Z"
+    },
+    {
+      "firstActivityAt": "2026-10-28T00:00:24Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "supabase/cli",
+      "number": 7354,
+      "title": "`secrets set` ignores `--workdir` and reads config.toml from the working directory",
+      "url": "https://github.com/supabase/cli/issues/7354",
+      "status": "resolved",
+      "createdAt": "2026-10-27T19:03:22Z",
+      "closedAt": "2026-10-28T11:34:52Z",
+      "comments": 1,
+      "labels": [
+        "🐛 Bug",
+        "supabase/cli"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-10-26T23:19:29Z",
+      "myComments": 2,
+      "kind": "triage",
+      "repo": "supabase/cli",
+      "number": 7286,
+      "title": "npm supabase@2.121.0 auto-exposes new public tables again when [api].auto_expose_new_tables is unset (regression of v2.106.0)",
+      "url": "https://github.com/supabase/cli/issues/7286",
+      "status": "closed",
+      "createdAt": "2026-10-22T22:58:09Z",
+      "closedAt": "2026-10-27T07:38:01Z",
+      "comments": 4,
+      "labels": [
+        "🐛 Bug",
+        "supabase/cli"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "huggingface/smolagents",
+      "number": 3084,
+      "title": "fix(models): support client-side stop sequences for reasoning models (#2923)",
+      "url": "https://github.com/huggingface/smolagents/pull/3084",
+      "status": "closed",
+      "draft": false,
+      "createdAt": "2026-10-26T16:29:09Z",
+      "closedAt": "2026-11-15T11:35:03Z",
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 559,
+      "deletions": 128,
+      "changedFiles": 3,
+      "commits": 3,
+      "reviewComments": 3,
+      "comments": 5,
+      "reviewers": [
+        "Ultroncn"
+      ],
+      "approved": false,
+      "labels": [
+        "needs-assigned-issue"
+      ],
+      "summary": null,
+      "note": "Closed under smolagents' rule that a PR needs an issue a maintainer has assigned to its author. I asked for assignment on #2923.",
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-10-26T16:29:09Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "BerriAI/litellm",
+      "number": 48343,
+      "title": "fix(anthropic-stream): stop synthesizing an empty text block on finish-only streams (#47576)",
+      "url": "https://github.com/BerriAI/litellm/pull/48343",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-10-25T18:47:42Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 111,
+      "deletions": 42,
+      "changedFiles": 2,
+      "commits": 1,
+      "reviewComments": 0,
+      "comments": 4,
+      "reviewers": [],
+      "approved": false,
+      "labels": [],
+      "firstActivityAt": "2026-10-25T18:47:42Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "PostHog/posthog",
+      "number": 123120,
+      "title": "fix(cohorts): support multi-column queries, timeouts, and error recovery",
+      "url": "https://github.com/PostHog/posthog/pull/123120",
+      "status": "landed",
+      "draft": false,
+      "createdAt": "2026-10-25T02:50:14Z",
+      "closedAt": "2026-10-30T19:39:26Z",
+      "landedAt": "2026-10-31T00:52:51Z",
+      "landedVia": {
+        "number": 126574,
+        "url": "https://github.com/PostHog/posthog/pull/126574",
+        "mergedAt": "2026-10-31T00:52:51Z",
+        "by": "haacked",
+        "evidenceUrl": "https://github.com/PostHog/posthog/pull/123120#issuecomment-6531938724"
+      },
+      "additions": 474,
+      "deletions": 68,
+      "changedFiles": 6,
+      "commits": 6,
+      "reviewComments": 19,
+      "comments": 8,
+      "reviewers": [
+        "haacked"
+      ],
+      "approved": true,
+      "labels": [
+        "feature/cohorts",
+        "team/feature-flags"
+      ],
+      "summary": "Improved static cohort recalculation for multi-column and aggregating HogQL queries, including timeout handling and stale error clearing.",
+      "note": null,
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-10-25T02:50:14Z"
+    },
+    {
+      "firstActivityAt": "2026-10-24T16:59:01Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "PostHog/posthog",
+      "number": 95830,
+      "title": "query-apm-spans rejects unwrapped input, driving the highest error rate in the APM MCP family",
+      "url": "https://github.com/PostHog/posthog/issues/95830",
+      "status": "resolved",
+      "createdAt": "2026-09-06T21:06:45Z",
+      "closedAt": "2026-11-07T21:30:10Z",
+      "comments": 2,
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-10-23T22:14:25Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "langchain-ai/langchain",
+      "number": 41250,
+      "title": "trim_messages double-counts request-level token costs and drops messages that fit",
+      "url": "https://github.com/langchain-ai/langchain/issues/41250",
+      "status": "open",
+      "createdAt": "2026-10-15T02:29:47Z",
+      "closedAt": null,
+      "comments": 2,
+      "labels": [
+        "bug",
+        "core",
+        "external"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "crewAIInc/crewAI",
+      "number": 8461,
+      "title": "fix(flow): preserve completed methods and execution history across from_pending",
+      "url": "https://github.com/crewAIInc/crewAI/pull/8461",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-10-23T15:38:15Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 269,
+      "deletions": 11,
+      "changedFiles": 3,
+      "commits": 2,
+      "reviewComments": 0,
+      "comments": 1,
+      "reviewers": [],
+      "approved": false,
+      "labels": [],
+      "firstActivityAt": "2026-10-23T15:38:15Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "run-llama/llama_index",
+      "number": 23659,
+      "title": "fix(core): preserve literal JSON fence markers in fenced payloads",
+      "url": "https://github.com/run-llama/llama_index/pull/23659",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-10-22T21:52:32Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 82,
+      "deletions": 1,
+      "changedFiles": 2,
+      "commits": 1,
+      "reviewComments": 0,
+      "comments": 2,
+      "reviewers": [],
+      "approved": false,
+      "labels": [],
+      "firstActivityAt": "2026-10-22T21:52:32Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "vercel/ai",
+      "number": 23833,
+      "title": "fix(harness-codex): enable supports_standalone_web_search for direct OpenAI provider",
+      "url": "https://github.com/vercel/ai/pull/23833",
+      "status": "closed",
+      "draft": false,
+      "createdAt": "2026-10-22T14:59:00Z",
+      "closedAt": "2026-11-04T18:43:15Z",
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 67,
+      "deletions": 0,
+      "changedFiles": 3,
+      "commits": 1,
+      "reviewComments": 0,
+      "comments": 3,
+      "reviewers": [],
+      "approved": false,
+      "labels": [
+        "harness/codex",
+        "task-identify-harness-labels-done"
+      ],
+      "summary": null,
+      "note": "I closed it as superseded by #24102.",
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-10-22T14:59:00Z"
+    },
+    {
+      "firstActivityAt": "2026-10-18T11:07:58Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "langchain-ai/langchain",
+      "number": 41259,
+      "title": "`trim_messages(strategy=\"last\", allow_partial=True)` can return messages that exceed `max_tokens`",
+      "url": "https://github.com/langchain-ai/langchain/issues/41259",
+      "status": "open",
+      "createdAt": "2026-10-15T17:10:20Z",
+      "closedAt": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "core",
+        "external"
+      ]
+    },
+    {
+      "firstActivityAt": "2026-10-14T15:49:30Z",
+      "myComments": 2,
+      "kind": "triage",
+      "repo": "crewAIInc/crewAI",
+      "number": 8091,
+      "title": "[BUG] result_as_answer discards after-tool hook replacement",
+      "url": "https://github.com/crewAIInc/crewAI/issues/8091",
+      "status": "open",
+      "createdAt": "2026-10-12T09:58:04Z",
+      "closedAt": null,
+      "comments": 3,
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "crewAIInc/crewAI",
+      "number": 8160,
+      "title": "fix(hooks): record after-tool hook replacements and isolate concurrent tool results",
+      "url": "https://github.com/crewAIInc/crewAI/pull/8160",
+      "status": "open",
+      "draft": false,
+      "createdAt": "2026-10-14T15:40:44Z",
+      "closedAt": null,
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 971,
+      "deletions": 97,
+      "changedFiles": 8,
+      "commits": 1,
+      "reviewComments": 6,
+      "comments": 2,
+      "reviewers": [],
+      "approved": false,
+      "labels": [],
+      "firstActivityAt": "2026-10-14T15:40:44Z"
+    },
+    {
+      "firstActivityAt": "2026-10-12T16:45:59Z",
+      "myComments": 1,
+      "kind": "triage",
+      "repo": "run-llama/llama_index",
+      "number": 22648,
+      "title": "[Bug]: BedrockEmbedding ignores additional_kwargs for Cohere models (can't set output_dimension on Embed v4)",
+      "url": "https://github.com/run-llama/llama_index/issues/22648",
+      "status": "open",
+      "createdAt": "2026-08-11T19:24:22Z",
+      "closedAt": null,
+      "comments": 3,
+      "labels": [
+        "bug",
+        "triage"
+      ]
+    },
+    {
+      "kind": "pr",
+      "repo": "run-llama/llama_index",
+      "number": 23472,
+      "title": "fix(bedrock): forward additional_kwargs in Cohere embedding request body",
+      "url": "https://github.com/run-llama/llama_index/pull/23472",
+      "status": "closed",
+      "draft": false,
+      "createdAt": "2026-10-12T16:37:30Z",
+      "closedAt": "2026-10-20T00:18:07Z",
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 191,
+      "deletions": 13,
+      "changedFiles": 6,
+      "commits": 1,
+      "reviewComments": 0,
+      "comments": 7,
+      "reviewers": [],
+      "approved": false,
+      "labels": [],
+      "summary": null,
+      "note": "Bot-closed as a duplicate of #22649.",
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-10-12T16:37:30Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "vercel/ai",
+      "number": 22968,
+      "title": "fix(svelte): preserve Headers instance entries in structured-object and completion requests",
+      "url": "https://github.com/vercel/ai/pull/22968",
+      "status": "landed",
+      "draft": false,
+      "createdAt": "2026-10-11T15:17:42Z",
+      "closedAt": "2026-10-20T04:10:56Z",
+      "landedAt": "2026-10-20T04:10:55Z",
+      "landedVia": null,
+      "additions": 100,
+      "deletions": 2,
+      "changedFiles": 5,
+      "commits": 2,
+      "reviewComments": 0,
+      "comments": 2,
+      "reviewers": [
+        "gr2m"
+      ],
+      "approved": true,
+      "labels": [
+        "task-merge-tracking-no-issue",
+        "task-identify-harness-labels-done"
+      ],
+      "summary": "Fixed Svelte integrations dropping headers when supplied as a Headers instance.",
+      "note": null,
+      "lesson": null,
+      "hidden": false,
+      "firstActivityAt": "2026-10-11T15:17:42Z"
+    },
+    {
+      "kind": "pr",
+      "repo": "Significant-Gravitas/AutoGPT",
+      "number": 10060,
+      "title": "docs: add comprehensive system requirements section",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT/pull/10060",
+      "status": "closed",
+      "draft": false,
+      "createdAt": "2025-05-29T16:35:25Z",
+      "closedAt": "2025-06-02T14:49:01Z",
+      "landedAt": null,
+      "landedVia": null,
+      "additions": 26,
+      "deletions": 0,
+      "changedFiles": 1,
+      "commits": 1,
+      "reviewComments": 0,
+      "comments": 6,
+      "reviewers": [],
+      "approved": false,
+      "labels": [
+        "size/m",
+        "platform/backend",
+        "Review effort 1/5"
+      ],
+      "firstActivityAt": "2025-05-29T16:35:25Z"
+    }
+  ]
+}

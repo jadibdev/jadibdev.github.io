@@ -1,0 +1,108 @@
+.home {
+  padding-top: 88px;
+}
+
+.kicker {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.h1 {
+  max-width: 980px;
+  margin: 16px 0 18px;
+  font-size: clamp(42px, 7vw, 92px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.h1 em {
+  font-style: italic;
+  color: var(--ink-2);
+}
+
+.lede {
+  margin: 0;
+  font-size: 17px;
+  color: var(--ink-2);
+}
+
+.doors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 64px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 2px solid var(--ink);
+}
+
+.doors li + li {
+  border-left: 1px solid var(--rule);
+}
+
+.door {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 18px 24px 26px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.doors li:first-child .door {
+  padding-left: 0;
+}
+
+.door:hover {
+  background: var(--paper-2);
+}
+
+.doorLabel {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  transition: color 0.15s;
+}
+
+.door:hover .doorLabel {
+  color: var(--proof);
+}
+
+.doorFigure {
+  margin-top: 22px;
+  font-size: 72px;
+  line-height: 1;
+  font-variant-numeric: lining-nums;
+}
+
+.doorUnit {
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.doorLine {
+  margin-top: 14px;
+  font-size: 13.5px;
+  color: var(--ink-3);
+}
+
+@media (max-width: 760px) {
+  .doors {
+    grid-template-columns: 1fr;
+  }
+  .doors li + li {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .door,
+  .doors li:first-child .door {
+    padding: 16px 0 20px;
+  }
+  .doorFigure {
+    font-size: 56px;
+  }
+}

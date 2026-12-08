@@ -1,0 +1,309 @@
+.page {
+  max-width: 860px;
+  padding-top: 40px;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.printBtn {
+  padding: 7px 14px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--paper);
+  background: var(--ink);
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.printBtn:hover {
+  background: var(--proof);
+}
+
+.sheet a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.head {
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.name {
+  margin: 0;
+  font-size: 56px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+
+.role {
+  margin: 8px 0 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 16px 0 0;
+  font-size: 14px;
+}
+
+.contact > * + *::before {
+  content: "·";
+  margin-right: 14px;
+  color: var(--ink-3);
+}
+
+.contact a {
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: var(--proof);
+}
+
+.summary {
+  margin: 20px 0 0;
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.section {
+  margin-top: 32px;
+}
+
+.h2 {
+  margin: 0 0 4px;
+  padding-bottom: 8px;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  border-bottom: 1px solid var(--rule);
+}
+
+.item {
+  padding: 16px 0 18px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.itemHead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+
+.itemName {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+.itemName a {
+  text-decoration: none;
+}
+
+.pill {
+  padding: 2px 8px;
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  border: 1.5px solid currentColor;
+  border-radius: 4px;
+}
+
+.tagline {
+  margin: 6px 0 0;
+  color: var(--ink-2);
+}
+
+.bullets {
+  list-style: disc;
+  margin: 10px 0 0;
+  padding-left: 18px;
+  font-size: 14.5px;
+}
+
+.bullets li + li {
+  margin-top: 4px;
+}
+
+.bullets li::marker {
+  color: var(--ink-3);
+}
+
+.stack {
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.oss {
+  padding: 12px 0 14px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.ossRef {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--landed) !important;
+  text-decoration: none;
+}
+
+.ossMeta {
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+.ossWhat {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+}
+
+.note {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.note a {
+  color: var(--proof) !important;
+}
+
+.body {
+  margin: 12px 0 0;
+  font-size: 15px;
+}
+
+.steps {
+  list-style: decimal-leading-zero;
+  margin: 10px 0 0;
+  padding-left: 22px;
+  font-size: 14.5px;
+}
+
+.steps li + li {
+  margin-top: 3px;
+}
+
+.steps li::marker {
+  font-family: var(--font-plex-mono), monospace;
+  font-size: 12px;
+  color: var(--ink-3);
+}
+
+.earlier {
+  margin: 10px 0 0;
+}
+
+.earlier div {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 12px;
+  padding: 7px 0;
+  font-size: 14.5px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.earlier dt {
+  font-size: 17px;
+}
+
+.earlier dd {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.closing {
+  margin: 36px 0 0;
+  padding-top: 16px;
+  font-size: 22px;
+  line-height: 1.3;
+  border-top: 1px solid var(--rule);
+}
+
+.closing a {
+  color: var(--proof) !important;
+}
+
+@media (max-width: 640px) {
+  .name {
+    font-size: 42px;
+  }
+  .earlier div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
+
+@page {
+  margin: 14mm 14mm 16mm;
+}
+
+@media print {
+  .page {
+    max-width: none;
+    padding: 0;
+  }
+  .sheet {
+    font-size: 10pt;
+  }
+  .name {
+    font-size: 30pt;
+  }
+  .contact {
+    font-size: 9.5pt;
+  }
+  .summary {
+    font-size: 11.5pt;
+  }
+  .section {
+    margin-top: 16px;
+  }
+  .item,
+  .oss,
+  .earlier div {
+    break-inside: avoid;
+  }
+  .item {
+    padding: 9px 0 11px;
+  }
+  .itemName {
+    font-size: 15pt;
+  }
+  .bullets,
+  .steps,
+  .ossWhat,
+  .note,
+  .body,
+  .earlier div {
+    font-size: 9.5pt;
+  }
+  .closing {
+    font-size: 13pt;
+  }
+  .sheet a {
+    text-decoration: none;
+  }
+}

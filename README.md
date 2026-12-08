@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# jadibdev.github.io
 
-## Getting Started
+Portfolio: Products, Open source, About. Concept: **Receipts**, so every claim links to its proof.
 
-First, run the development server:
+Next.js 16 (App Router, static export) + Motion, deployed to GitHub Pages.
+The résumé stays at `/resume/`, served from the separate `resume` repo.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Open-source ledger
+
+- `scripts/fetch-oss.mjs` pulls my PRs, issues and review/triage threads outside my own repos from the
+  GitHub API and writes `data/oss.json`. Token: `GITHUB_TOKEN`, else `gh auth token`.
+- A fork PR a maintainer re-created and merged counts as **landed** only if the API confirms the re-created
+  PR merged (detected from the maintainer's or bot's comment; credited to the human, not the bot).
+- Repos under 50 stars are skipped (Microverse peer reviews). Override per item in `data/overrides.json`.
+- `data/overrides.json` holds hand-written `note` and `lesson` per `owner/repo#number`. Lessons are mine to write.
+
+## Run
+
+```
+node scripts/fetch-oss.mjs   # refresh data
+npm run dev                  # http://localhost:3000
+npm run build                # static site in out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`.github/workflows/deploy.yml` fetches, builds and deploys on push to `main` and daily at 06:17 UTC.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Status (2026-12-08)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Done: all three pages and a home page.
+- Products: case files for Honestfit, Dissent, Dissent CLI in `src/content/products.ts`. Each claim has receipts
+  (files at `blob/HEAD/...` in the product repo). All three repos are public; every receipt is a link.
+- About: text from the GitHub profile README (`jadibdev/jadibdev`); landed PRs come from `data/oss.json`, with
+  summaries in `data/overrides.json`.
+- Contact lives in `src/content/profile.ts`.
+- Open source: ledger, timeline, receipts (unchanged).
+- Résumé: now a page of this site at `/resume/` (`src/app/resume/page.tsx`), built from the same data
+  (products, oss.json, profile.ts), so it can't drift and its in-review count refreshes on every build. Print
+  styles hide the site chrome; "Print / save as PDF" button on the page.
+- The old `resume` repo (served at /resume/ today) has uncommitted edits that are now superseded. At deploy,
+  turn off GitHub Pages on that repo so it can't shadow the site's /resume/ path.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next:
+1. Cross-model review of all public copy (products, about, home, ledger notes, résumé) before launch.
+2. Write `lesson` entries in `data/overrides.json`.
+3. Create the `jadibdev.github.io` repo, push, set Pages source to "GitHub Actions"; turn off Pages on `resume`.
+4. Résumé additions the user plans (work history was dropped for now: the old entries had blank company and dates).

@@ -1,0 +1,23 @@
+{
+  "huggingface/smolagents#3084": {
+    "note": "Closed under smolagents' rule that a PR needs an issue a maintainer has assigned to its author. I asked for assignment on #2923."
+  },
+  "vercel/ai#24334": {
+    "note": "Replaced by the maintainers' own fix in #24408, which also resolved the issue."
+  },
+  "vercel/ai#23833": {
+    "note": "I closed it as superseded by #24102."
+  },
+  "run-llama/llama_index#23472": {
+    "note": "Bot-closed as a duplicate of #22649."
+  },
+  "PostHog/posthog#136532": {
+    "summary": "Added a personhog RPC that removes up to 10,000 listed people from a cohort in one call, deleting them in concurrent chunks."
+  },
+  "PostHog/posthog#123120": {
+    "summary": "Improved static cohort recalculation for multi-column and aggregating HogQL queries, including timeout handling and stale error clearing."
+  },
+  "vercel/ai#22968": {
+    "summary": "Fixed Svelte integrations dropping headers when supplied as a Headers instance."
+  }
+}
