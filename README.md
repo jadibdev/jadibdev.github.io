@@ -39,8 +39,12 @@ Done: all three pages and a home page.
 - The old `resume` repo (served at /resume/ today) has uncommitted edits that are now superseded. At deploy,
   turn off GitHub Pages on that repo so it can't shadow the site's /resume/ path.
 
+Live since 2026-12-08 at https://jadibdev.github.io (Pages source: GitHub Actions). Pages is turned off on the
+old `resume` repo so it can't shadow /resume/; its local uncommitted edits are superseded and can be discarded.
+Launched with the two-model copy review waived by the user for this launch.
+
 Next:
-1. Cross-model review of all public copy (products, about, home, ledger notes, résumé) before launch.
+1. Two-model review of all public copy (products, about, home, ledger notes, résumé); apply what's adopted.
 2. Write `lesson` entries in `data/overrides.json`.
-3. Create the `jadibdev.github.io` repo, push, set Pages source to "GitHub Actions"; turn off Pages on `resume`.
-4. Résumé additions the user plans (work history was dropped for now: the old entries had blank company and dates).
+3. Résumé additions the user plans (work history, with company names and dates).
+4. Bump workflow actions off Node 20 (checkout, setup-node, upload-pages-artifact, deploy-pages) when newer majors exist.
