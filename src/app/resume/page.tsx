@@ -55,6 +55,9 @@ export default function ResumePage() {
             <a href={profile.linkedin}>LinkedIn</a>
             <a href={profile.site}>Portfolio</a>
           </p>
+          <p className={`${styles.printOnly} ${styles.available}`}>
+            Looking to work with an engineering team: full-time, part-time, or contract.
+          </p>
         </header>
 
         <p className={`serif ${styles.summary}`}>{SUMMARY}</p>
@@ -118,6 +121,13 @@ export default function ResumePage() {
 
         <section className={styles.section}>
           <h2 className={`mono ${styles.h2}`}>How I work</h2>
+          <p className={`${styles.printOnly} ${styles.body}`}>
+            A multi-model AI workflow (Claude, GPT, Gemini, Copilot and open models) that challenges one model&apos;s
+            first answer with others. I investigate the codebase, reproduce the behavior, compare implementations,
+            write regression tests, run the checks, and iterate through review. AI use is disclosed in every PR I
+            submit, and I stand behind the changes I propose.
+          </p>
+          <div className={styles.screenOnly}>
           <p className={styles.body}>
             I use a multi-model AI workflow involving Claude, GPT, Gemini, Copilot, as well as open source models.
             Rather than relying on one model&apos;s first answer, I use multiple systems to investigate problems,
@@ -132,6 +142,7 @@ export default function ResumePage() {
             AI is an explicit part of my workflow, and I disclose its use in the pull requests I submit. The tools help
             me work. I remain responsible for understanding, evaluating, and standing behind the changes I propose.
           </p>
+          </div>
         </section>
 
         <section className={styles.section}>
@@ -140,7 +151,15 @@ export default function ResumePage() {
             I built four AI products. None became commercially successful, but each gave me practical experience taking
             software from an idea to a working implementation.
           </p>
-          <dl className={styles.earlier}>
+          <p className={`${styles.printOnly} ${styles.earlierInline}`}>
+            {EARLIER.map(([n, w], i) => (
+              <span key={n}>
+                {i > 0 && " "}
+                <b>{n}:</b> {w.replace(/\.$/, "")}.
+              </span>
+            ))}
+          </p>
+          <dl className={`${styles.screenOnly} ${styles.earlier}`}>
             {EARLIER.map(([n, w]) => (
               <div key={n}>
                 <dt className="serif">{n}</dt>
@@ -150,7 +169,7 @@ export default function ResumePage() {
           </dl>
         </section>
 
-        <section className={styles.section}>
+        <section className={`${styles.section} ${styles.screenOnly}`}>
           <h2 className={`mono ${styles.h2}`}>What I&apos;m looking for</h2>
           <p className={styles.body}>
             I&apos;m looking to work with an engineering team in a full-time, part-time, or contract capacity.

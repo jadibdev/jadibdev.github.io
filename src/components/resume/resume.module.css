@@ -126,8 +126,7 @@
 .pill {
   padding: 2px 8px;
   font-size: 10.5px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
   color: var(--ink-2);
   border: 1.5px solid currentColor;
   border-radius: 4px;
@@ -257,11 +256,41 @@
   }
 }
 
+.printOnly {
+  display: none;
+}
+
 @page {
   margin: 14mm 14mm 16mm;
 }
 
 @media print {
+  .printOnly {
+    display: block;
+  }
+  /* Never leave a section heading alone at the foot of a page. */
+  .h2 {
+    break-after: avoid;
+  }
+  .section {
+    break-inside: auto;
+  }
+  .screenOnly {
+    display: none;
+  }
+  .available {
+    margin: 6px 0 0;
+    font-size: 9.5pt;
+    color: var(--ink-2);
+  }
+  .earlierInline {
+    margin: 6px 0 0;
+    font-size: 9.5pt;
+    line-height: 1.45;
+  }
+  .earlierInline b {
+    font-weight: 600;
+  }
   .page {
     max-width: none;
     padding: 0;
