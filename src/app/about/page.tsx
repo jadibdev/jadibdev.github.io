@@ -21,10 +21,20 @@ export default function AboutPage() {
   return (
     <article className={styles.page}>
       <header className={`wrap ${styles.hero}`}>
-        <p className={`mono ${styles.kicker}`}>about · {profile.role}</p>
-        <h1 className={`serif ${styles.h1}`}>
-          I&apos;ve been building software since 2013, when I wrote my first line of C.
-        </h1>
+        <div className={styles.heroText}>
+          <p className={`mono ${styles.kicker}`}>about · {profile.role}</p>
+          <h1 className={`serif ${styles.h1}`}>
+            I&apos;ve been building software since 2013, when I wrote my first line of C.
+          </h1>
+        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element -- static export, pre-sized webp */}
+        <img
+          src="/about/portrait-800.webp"
+          alt={`Portrait of ${profile.name}`}
+          width={800}
+          height={800}
+          className={styles.portrait}
+        />
       </header>
 
       <section className={`wrap ${styles.split}`}>

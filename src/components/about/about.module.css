@@ -3,8 +3,28 @@
 }
 
 .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 56px;
+  align-items: end;
   padding-top: 72px;
   padding-bottom: 56px;
+}
+
+.heroText {
+  min-width: 0;
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid var(--rule-strong);
+  box-shadow: var(--shadow);
+  transform: rotate(1.5deg);
 }
 
 .kicker {
@@ -204,6 +224,15 @@
 }
 
 @media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .portrait {
+    width: 160px;
+    order: -1;
+    transform: none;
+  }
   .split {
     grid-template-columns: 1fr;
     gap: 0;

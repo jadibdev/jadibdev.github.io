@@ -35,7 +35,11 @@ export default function Home() {
 
   return (
     <div className={`wrap ${styles.home}`}>
-      <p className={`mono ${styles.kicker}`}>{profile.role}</p>
+      <div className={styles.byline}>
+        {/* eslint-disable-next-line @next/next/no-img-element -- static export, pre-sized webp */}
+        <img src="/about/portrait-240.webp" alt="" width={240} height={240} className={styles.avatar} />
+        <p className={`mono ${styles.kicker}`}>{profile.role}</p>
+      </div>
       <h1 className={`serif ${styles.h1}`}>
         I don&apos;t claim a conventional background. <em>I invite people to look at the work.</em>
       </h1>

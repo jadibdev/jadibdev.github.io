@@ -2,6 +2,21 @@
   padding-top: 88px;
 }
 
+.byline {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--rule-strong);
+}
+
 .kicker {
   margin: 0;
   font-size: 12px;
