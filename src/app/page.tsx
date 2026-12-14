@@ -14,7 +14,7 @@ export default function Home() {
       href: "/products/",
       label: "Products",
       figure: String(products.length),
-      unit: "finished",
+      unit: "shipped",
       line: products.map((p) => p.name).join(" · "),
     },
     {

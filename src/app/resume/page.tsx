@@ -8,7 +8,7 @@ import styles from "@/components/resume/resume.module.css";
 
 export const metadata: Metadata = {
   title: "Résumé",
-  description: "One-page résumé: finished products, merged open-source work, and how I work.",
+  description: "Résumé: products, merged open-source work, and how I work.",
 };
 
 // Built from the same data as the rest of the site, so it can't drift from it.
@@ -63,7 +63,7 @@ export default function ResumePage() {
         <p className={`serif ${styles.summary}`}>{SUMMARY}</p>
 
         <section className={styles.section}>
-          <h2 className={`mono ${styles.h2}`}>Products · finished</h2>
+          <h2 className={`mono ${styles.h2}`}>Products</h2>
           {products.map((p) => (
             <div key={p.slug} className={styles.item}>
               <div className={styles.itemHead}>
@@ -84,8 +84,11 @@ export default function ResumePage() {
                 )}
               </p>
               <ul className={styles.bullets}>
-                {p.claims.slice(0, 3).map((c) => (
-                  <li key={c.text}>{c.text}</li>
+                {/* Print keeps two claims per product so the PDF stays on two pages. */}
+                {p.claims.slice(0, 3).map((c, i) => (
+                  <li key={c.text} className={i >= 2 ? styles.screenOnly : undefined}>
+                    {c.text}
+                  </li>
                 ))}
               </ul>
               <p className={`mono ${styles.stack}`}>{p.stack.join(" · ")}</p>

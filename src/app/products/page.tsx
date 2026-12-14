@@ -5,17 +5,17 @@ import styles from "@/components/products/products.module.css";
 
 export const metadata: Metadata = {
   title: "Products",
-  description: "Finished products, each with a case file: the problem, what it claims, the proof, and what it doesn't do yet.",
+  description: "Products, each with a case file: the problem, what it claims, the proof, and what it doesn't do yet.",
 };
 
 export default function ProductsPage() {
   return (
     <div className={styles.page}>
       <section className={`wrap ${styles.intro}`}>
-        <p className={`mono ${styles.kicker}`}>case files · finished work only</p>
+        <p className={`mono ${styles.kicker}`}>case files · shipped and public</p>
         <h1 className={`serif ${styles.h1}`}>Products</h1>
         <p className={styles.lede}>
-          Things I&apos;ve finished. Each one has a case file: the problem it solves, what it claims, where the proof
+          Things I&apos;ve built and shipped. Each one has a case file: the problem it solves, what it claims, where the proof
           lives in the code, and what it doesn&apos;t do yet.
         </p>
         <ol className={styles.index}>

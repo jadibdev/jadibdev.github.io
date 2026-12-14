@@ -1,6 +1,6 @@
 import { receiptHref, type Product } from "@/content/products";
 import { ClaimList } from "./ClaimList";
-import { HonestfitVisual, DissentVisual, CliVisual } from "./Visuals";
+import { HonestfitVisual, GworkerVisual, DissentVisual, CliVisual } from "./Visuals";
 import styles from "./products.module.css";
 
 export function CaseFile({ product: p, index }: { product: Product; index: number }) {
@@ -48,6 +48,7 @@ export function CaseFile({ product: p, index }: { product: Product; index: numbe
           </div>
           <div className={styles.visual}>
             {p.visual === "honestfit" && <HonestfitVisual />}
+            {p.visual === "gworker" && <GworkerVisual />}
             {p.visual === "dissent" && <DissentVisual />}
             {p.visual === "cli" && <CliVisual />}
           </div>

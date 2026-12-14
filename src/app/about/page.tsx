@@ -126,7 +126,7 @@ export default function AboutPage() {
             ))}
           </dl>
           <p className={styles.muted}>
-            What I&apos;ve finished since is on the <Link href="/products/">products</Link> page.
+            What I&apos;ve built since is on the <Link href="/products/">products</Link> page.
           </p>
         </div>
       </section>

@@ -27,7 +27,7 @@ npm run build                # static site in out/
 ## Status (2026-12-08)
 
 Done: all three pages and a home page.
-- Products: case files for Honestfit, Dissent, Dissent CLI in `src/content/products.ts`. Each claim has receipts
+- Products: case files for Honestfit, G-worker, Dissent, Dissent CLI in `src/content/products.ts`. Each claim has receipts
   (files at `blob/HEAD/...` in the product repo). All three repos are public; every receipt is a link.
 - About: text from the GitHub profile README (`jadibdev/jadibdev`); landed PRs come from `data/oss.json`, with
   summaries in `data/overrides.json`.

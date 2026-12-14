@@ -38,6 +38,39 @@ export function HonestfitVisual() {
   );
 }
 
+export function GworkerVisual() {
+  const reduce = useReducedMotion();
+  return (
+    <figure className={styles.shots}>
+      <motion.img
+        src="/products/g-worker/dashboard.webp"
+        alt="G-worker's activity feed: an email with hidden instructions to the AI, flagged, with a safe draft that ignores them"
+        width={1440}
+        height={900}
+        className={styles.shotMain}
+        initial={reduce ? false : { opacity: 0, y: 16 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "-80px" }}
+        transition={{ duration: 0.7, ease }}
+      />
+      <motion.img
+        src="/products/g-worker/judge.webp"
+        alt="The pipeline trace: the judge rejects a draft for adding safety advice the business's files don't support"
+        width={1124}
+        height={962}
+        className={styles.shotInset}
+        initial={reduce ? false : { opacity: 0, y: 24, rotate: 0 }}
+        whileInView={{ opacity: 1, y: 0, rotate: -2 }}
+        viewport={{ once: true, margin: "-80px" }}
+        transition={{ duration: 0.7, delay: 0.25, ease }}
+      />
+      <figcaption className={`mono ${styles.caption}`}>
+        From the public demo, a recorded run with a real model. The company and senders are fictional.
+      </figcaption>
+    </figure>
+  );
+}
+
 // An illustration of Dissent's ledger, built from the README's quick-start
 // schema. Labeled as such on the page: it is not a recorded run.
 const WITNESSES = ["gpt-4o-mini", "gemini-2.5-flash", "glm-4.7-flash"];

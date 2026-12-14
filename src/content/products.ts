@@ -31,7 +31,7 @@ export interface Product {
   checks: string[];
   notYet: string[];
   stack: string[];
-  visual: "honestfit" | "dissent" | "cli";
+  visual: "honestfit" | "gworker" | "dissent" | "cli";
 }
 
 export const products: Product[] = [
@@ -96,6 +96,72 @@ export const products: Product[] = [
     ],
     stack: ["Next.js", "Supabase", "OpenAI-compatible APIs", "Upstash Redis", "Playwright", "Vitest"],
     visual: "honestfit",
+  },
+  {
+    slug: "g-worker",
+    name: "G-worker",
+    kind: "Self-hosted agent · open source",
+    tagline: "An AI assistant for Gmail that writes reply drafts, and never sends one without your click.",
+    repo: "jadibdev/g-worker",
+    repoPublic: true,
+    license: "Apache-2.0",
+    links: [{ label: "Live demo, no login", href: "https://gworker-demo.vercel.app" }],
+    problem:
+      "An email agent that sends on its own turns every model mistake, and every prompt injection hidden in an email, into something said to a customer under your name. G-worker reads the inbox, sorts it and drafts replies, but the only thing it can do in Gmail is leave a draft. When it doesn't know enough to answer, it asks you instead of guessing.",
+    claims: [
+      {
+        text: "Drafts only: the background worker creates Gmail drafts and never calls a send endpoint. Mail leaves only when a person sends it.",
+        receipts: [
+          { label: "ADR 0001: drafts only", path: "docs/adr/0001-drafts-only.md" },
+          { label: "drafts.create in the worker", path: "agents/gmail-worker/index.js" },
+        ],
+      },
+      {
+        text: "A second model pass judges each confident draft for faithfulness, relevance, tone and real attachments. A rejected draft becomes a card that asks you for context.",
+        receipts: [
+          { label: "evaluateDraft()", path: "packages/adk/src/ai/aiClient.ts" },
+          { label: "Judge and retry in the pipeline", path: "agents/gmail-worker/index.js" },
+          { label: "See a rejection in the demo", href: "https://gworker-demo.vercel.app" },
+        ],
+      },
+      {
+        text: "Crash-safe: if the worker dies between creating a draft and recording it, the retry adopts that draft instead of writing a second one.",
+        receipts: [
+          { label: "ADR 0002: leases and reconciliation", path: "docs/adr/0002-lease-idempotency-and-crash-safe-drafts.md" },
+          { label: "Crash-point tests", path: "agents/gmail-worker/__tests__/crashRecovery.test.js" },
+        ],
+      },
+      {
+        text: "Every draft and card carries a trace: the models used, each step's output and timing, and the reason for the decision. Raw prompts and email bodies are left out.",
+        receipts: [{ label: "Pipeline trace", path: "agents/gmail-worker/lib/pipelineTrace.js" }],
+      },
+      {
+        text: "Bring your own model: Gemini, OpenAI, Anthropic or any OpenAI-compatible endpoint, including a local Ollama. Gmail tokens are encrypted with AES-256-GCM at rest.",
+        receipts: [
+          { label: "Provider registry", path: "packages/adk/src/ai/providers.ts" },
+          { label: "Token encryption", path: "packages/adk/src/utils/tokenCrypto.ts" },
+        ],
+      },
+      {
+        text: "The public demo is the real dashboard built in demo mode, which can't reach Gmail, a database or a model, whatever a visitor sends.",
+        receipts: [
+          { label: "Demo notes: the safety rule", path: "docs/DEMO.md" },
+          { label: "Demo safety tests", path: "packages/dashboard/__tests__/demoSafety.test.ts" },
+        ],
+      },
+    ],
+    checks: [
+      "18 eval cases, including red-team prompt-injection and data-exfiltration attempts, replayed in CI from recorded responses with no key.",
+      "CI runs type-checks, the tests of all three packages with the store contract suite on Postgres 17, a demo-mode build and smoke test, and a docker compose boot that checks both health endpoints.",
+      "The demo plays back a recorded run of the real pipeline with a real model, and its banner names the model and date.",
+    ],
+    notYet: [
+      "The README calls it a work in progress. It started as a hosted product, which has shut down; this is the self-hosted, open-source version.",
+      "Self-hosting needs your own Google OAuth client, Postgres and model key.",
+      "The judge is another model and can be wrong either way. What keeps a bad draft from reaching a customer is drafts-only, not the judge.",
+    ],
+    stack: ["Next.js", "Node", "Postgres", "Drizzle", "Vercel AI SDK", "Gmail API", "Docker Compose", "Vitest"],
+    visual: "gworker",
   },
   {
     slug: "dissent",
