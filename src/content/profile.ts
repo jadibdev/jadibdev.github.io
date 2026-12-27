@@ -21,7 +21,7 @@ export const WORKFLOW = [
 
 export const EARLIER: [string, string][] = [
   ["HireProof", "Resume optimization with honesty checks and an LLM evaluation suite."],
-  ["G-worker", "First a hosted service for Gmail; it shut down and is now open source (see Products)."],
+  ["G-worker", "A hosted app and open-source agent for Gmail (see Products)."],
   ["Sales Layer", "Sales call analysis grounded in transcript evidence."],
   ["Epistemic", "A concept for adversarial, multi-model verification of AI code review."],
 ];

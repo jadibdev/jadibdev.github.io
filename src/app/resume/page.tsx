@@ -71,7 +71,7 @@ export default function ResumePage() {
                   <a href={`https://github.com/${p.repo}`}>{p.name}</a>
                 </h3>
                 <span className={`mono ${styles.pill}`}>
-                  {p.version ? `npm v${p.version}` : "live demo"} · {p.license}
+                  {p.version ? `npm v${p.version}` : "live"} · {p.license}
                 </span>
               </div>
               <p className={styles.tagline}>

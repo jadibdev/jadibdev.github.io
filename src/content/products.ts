@@ -100,12 +100,12 @@ export const products: Product[] = [
   {
     slug: "g-worker",
     name: "G-worker",
-    kind: "Self-hosted agent · open source",
+    kind: "Gmail agent · hosted app, open source",
     tagline: "An AI assistant for Gmail that writes reply drafts, and never sends one without your click.",
     repo: "jadibdev/g-worker",
     repoPublic: true,
     license: "Apache-2.0",
-    links: [{ label: "Live demo, no login", href: "https://gworker-demo.vercel.app" }],
+    links: [{ label: "Open the app", href: "https://gworker.vercel.app" }],
     problem:
       "An email agent that sends on its own turns every model mistake, and every prompt injection hidden in an email, into something said to a customer under your name. G-worker reads the inbox, sorts it and drafts replies, but the only thing it can do in Gmail is leave a draft. When it doesn't know enough to answer, it asks you instead of guessing.",
     claims: [
@@ -121,7 +121,6 @@ export const products: Product[] = [
         receipts: [
           { label: "evaluateDraft()", path: "packages/adk/src/ai/aiClient.ts" },
           { label: "Judge and retry in the pipeline", path: "agents/gmail-worker/index.js" },
-          { label: "See a rejection in the demo", href: "https://gworker-demo.vercel.app" },
         ],
       },
       {
@@ -142,21 +141,13 @@ export const products: Product[] = [
           { label: "Token encryption", path: "packages/adk/src/utils/tokenCrypto.ts" },
         ],
       },
-      {
-        text: "The public demo is the real dashboard built in demo mode, which can't reach Gmail, a database or a model, whatever a visitor sends.",
-        receipts: [
-          { label: "Demo notes: the safety rule", path: "docs/DEMO.md" },
-          { label: "Demo safety tests", path: "packages/dashboard/__tests__/demoSafety.test.ts" },
-        ],
-      },
     ],
     checks: [
       "18 eval cases, including red-team prompt-injection and data-exfiltration attempts, replayed in CI from recorded responses with no key.",
       "CI runs type-checks, the tests of all three packages with the store contract suite on Postgres 17, a demo-mode build and smoke test, and a docker compose boot that checks both health endpoints.",
-      "The demo plays back a recorded run of the real pipeline with a real model, and its banner names the model and date.",
     ],
     notYet: [
-      "The README calls it a work in progress. It started as a hosted product, which has shut down; this is the self-hosted, open-source version.",
+      "The README calls it a work in progress.",
       "Self-hosting needs your own Google OAuth client, Postgres and model key.",
       "The judge is another model and can be wrong either way. What keeps a bad draft from reaching a customer is drafts-only, not the judge.",
     ],
