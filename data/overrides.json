@@ -17,6 +17,9 @@
   "PostHog/posthog#123120": {
     "summary": "Improved static cohort recalculation for multi-column and aggregating HogQL queries, including timeout handling and stale error clearing."
   },
+  "vercel/ai#24911": {
+    "summary": "Made generateText and streamText respect the abort signal around approved tool execution, so a cancelled run no longer runs the tool or starts the model, and documented where to checkpoint a tool-approval continuation."
+  },
   "vercel/ai#22968": {
     "summary": "Fixed Svelte integrations dropping headers when supplied as a Headers instance."
   }

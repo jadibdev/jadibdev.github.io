@@ -104,6 +104,25 @@ async function detectLandedVia(repo, number) {
       }
     }
   }
+  // A maintainer who carries my PR onto a branch of their own may never comment on mine.
+  // Their PR points back at it instead: "Supersedes #N" or "Original contribution by @me in #N".
+  const timeline = (await gh(`/repos/${repo}/issues/${number}/timeline?per_page=100`)) || [];
+  const claim = new RegExp(`(?:supersedes|replaces) #${number}\\b|original contribution by @${USER}\\b`, "i");
+  for (const ev of timeline) {
+    const src = ev.event === "cross-referenced" ? ev.source?.issue : null;
+    if (!src?.pull_request || src.repository_url?.replace("https://api.github.com/repos/", "") !== repo) continue;
+    if (src.user?.login === USER || src.user?.type === "Bot" || !claim.test(src.body || "")) continue;
+    const target = await gh(`/repos/${repo}/pulls/${src.number}`);
+    if (target?.merged_at) {
+      return {
+        number: src.number,
+        url: target.html_url,
+        mergedAt: target.merged_at,
+        by: src.user?.login,
+        evidenceUrl: target.html_url,
+      };
+    }
+  }
   return null;
 }
 
