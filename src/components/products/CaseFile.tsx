@@ -36,12 +36,12 @@ export function CaseFile({ product: p, index }: { product: Product; index: numbe
                 </a>
               ))}
               {repoHref ? (
-                <a href={repoHref} className={styles.linkBtnGhost}>
-                  <span className="mono">{p.repo}</span> <span aria-hidden>↗</span>
+                <a href={repoHref} className={styles.linkBtnGhost} aria-label={`Source code: ${p.repo} on GitHub`}>
+                  <span className="mono">Source code</span> <span aria-hidden>↗</span>
                 </a>
               ) : (
                 <span className={styles.linkPending}>
-                  <span className="mono">{p.repo}</span> · going public soon
+                  <span className="mono">Source code</span> · going public soon
                 </span>
               )}
             </div>

@@ -43,10 +43,7 @@ export const products: Product[] = [
     repo: "jadibdev/honestfit",
     repoPublic: true,
     license: "MIT",
-    links: [
-      { label: "Live demo", href: "https://honestfit.vercel.app" },
-      { label: "Example result, no login", href: "https://honestfit.vercel.app/example" },
-    ],
+    links: [{ label: "Open the app", href: "https://honestfit.vercel.app" }],
     problem:
       "Most AI resume tools optimize for keyword match. That tends to produce a resume with skills you don't have, which falls apart in the first interview. Honestfit takes the opposite trade: a lower match score you can defend beats a high one you can't.",
     claims: [
@@ -58,7 +55,7 @@ export const products: Product[] = [
         ],
       },
       {
-        text: "Bring your own key: it's stored in your browser and sent per request. The server doesn't store or log it.",
+        text: "In bring-your-own-key mode, your key is stored in your browser and sent per request. The server doesn't store or log it.",
         receipts: [
           { label: "Per-request key handling", path: "src/lib/ai/byok.ts" },
           { label: "Log and Sentry redaction", path: "src/lib/ai/redact.ts" },
